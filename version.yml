@@ -2,5 +2,5 @@
 variables:
   MAJOR: 10
   MINOR: 11
-  PATCH: 23
+  PATCH: 24
   REVISION: 1
